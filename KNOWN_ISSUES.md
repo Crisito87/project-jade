@@ -1,22 +1,31 @@
 # Compatibility and known limitations
 
-## Playing and saving
+## Supported edition
 
-- The supported source is the Japanese Dreamcast disc T-14304M V1.027 matching the [installation hashes](INSTALL.md).
-- Testing used Flycast 2.7, offline, at 640 × 480. It covered start-up, towns, shops, missions, combat on the first floors of Monster Cave, returning to town, saving and loading, and exchanging saves with the Japanese disc.
-- **This release has not been verified on a real Dreamcast.** Drive emulators, video cables and real VMUs may behave differently.
-- During early development, one Dreamcast session with a wireless controller adapter showed missing and unformatted VMU warnings although the console listed 200 free blocks. The cause was never found. VMU detection is unchanged from the Japanese game.
-- Online play, the browser's connection screens with a real service and RetroAchievements are untested.
-- No one has played all four stories from start to finish in English. Late scenes were checked from the finished disc's text or shown in isolated tests.
+English 1.0 requires the Japanese Dreamcast edition of *Rune Jade*, **T-14304M · V1.027**, in the [verified three-track GDI layout](INSTALL.md).
+
+## Compatibility
+
+| Environment | Status |
+|---|---|
+| Flycast 2.7 | Offline play tested at 640 × 480. The English GDI and a lossless CHD conversion both started successfully. |
+| Saves | Save and load verified in both directions between the Japanese and English discs in Flycast. Back up the VMU before switching editions. |
+| Dreamcast hardware | The published image has not been verified on an original console. Optical drive emulators, video cables and physical VMUs remain unverified. |
+| Network features | Online multiplayer and Dream Passport connections to live services remain untested. The translation preserves the original network behavior. |
+| RetroAchievements | Compatibility remains untested. |
+
+An earlier hardware test with a wireless controller adapter produced missing or unformatted VMU warnings despite the console reporting 200 free blocks. The cause remains unknown. English 1.0 retains the Japanese game’s VMU detection logic.
 
 ## Text and artwork
 
-- Item names of 14 or 15 letters, such as Leather Shield and Titanium Shield, wrap in the Items list. The longest slightly overrun their Gear box.
-- Long character titles use tighter or narrower letters.
-- Pickup notices stay on screen for about 15 seconds, as in the Japanese game.
-- Some names have uncertain readings, including Nagato and Masamne among the weapons and several towns and characters.
-- Three pieces of artwork stay in Japanese because no one has seen the game show them: a House tile, a “not connected” device icon and a network notice. Two bank speeches and one mission speech that nothing in the game calls are also untranslated.
-- Staff names, guild emblems, a shop ledger and other background lettering stay in Japanese by design.
-- No qualified human reader has compared the English with the Japanese.
+- Long equipment names such as **Leather Shield** and **Titanium Shield** can wrap in Items. The longest names can extend slightly beyond the Gear window.
+- Long character titles use tighter spacing or narrower letters. Item pickup messages remain visible for about 15 seconds, as in the Japanese game.
+- Some weapon, character and place names have uncertain readings, including the weapons Nagato and Masamne.
+- Staff names, Japanese name entry, guild emblems, a shop ledger, some background lettering and shared network text retain the original Japanese.
+- Three Japanese graphics have uncertain in-game use. These are a House tile, a disconnected-device icon and a network notice. Two bank dialogue passages and one mission passage also remain in Japanese. No direct references to those passages were identified.
 
-If something interferes with play, [report it on GitHub](https://github.com/Crisito87/project-jade/issues).
+## Review coverage
+
+Some late scenes were inspected through text review or direct display in the emulator. Complete playthroughs of all four stories remain unverified. The [release notes](RELEASE_NOTES.md) describe the testing and AI-assisted review. There has been no independent human Japanese-language review.
+
+[Report a translation or display issue](https://github.com/Crisito87/project-jade/issues)

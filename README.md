@@ -1,17 +1,15 @@
 # Project Jade
-*Rune Jade* (ルーンジェイド) · Dreamcast · Japan, 2000
+*Rune Jade* (ルーンジェイド) · Sega Dreamcast · Japan, 2000
 
 [**Download English 1.0**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0.zip) · [Report a bug](https://github.com/Crisito87/project-jade/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
 
-Pick up your license from the mayor, take a mission at the front desk and step through the gate to base camp. Below it, Monster Cave is waiting.
+**Project Jade English 1.0** is a free English translation of Hudson Soft’s Dreamcast action RPG *Rune Jade*. Each of the four playable classes has a distinct hometown and story. The game supports offline single-player missions, dungeon exploration and equipment customization with Jades.
 
-*Rune Jade* is Hudson Soft's action RPG for the Dreamcast. You choose a Knight, Mage, Monk or Ninja, each with a hometown and story of their own, and go down into dungeons for gold, gear and the Jade you set into it. It was sold as a network game, and it can also be played alone and offline.
-
-Project Jade is a free, unofficial English fan translation. You'll need **your own copy of the Japanese Dreamcast disc, T-14304M**. The download contains a patch, a small installer and documentation.
+This release preserves the original gameplay and save format. The experimental Enhanced edition is separate and private.
 
 ## Screenshots
 
-These images come from the approved English disc, captured at its native 640 × 480.
+English 1.0 · Native Dreamcast resolution, 640 × 480.
 
 <table>
 <tr>
@@ -36,44 +34,54 @@ These images come from the approved English disc, captured at its native 640 × 
 
 | Area | English 1.0 |
 |---|---|
-| Text | The stories of all four classes, townsfolk, tutorials, missions, items, spells, menus, VMU messages, 1,473 character titles and the staff roles in the credits |
-| Graphics | Menu headings, spell names, equipment tabs and lobby labels, plus the menus of the Dream Passport browser on the disc |
-| Kept in Japanese | Staff and player names, the kana keyboards, guild emblems and the text the game sends over the network |
-| Original presentation | Opening movie, music, voices and artwork preserved |
-| Gameplay | Combat, items, dungeons and saves work as in the Japanese game. Two starting settings differ. [Details](CHANGELOG.md) |
-| Verification | All 3,208 catalog records read back from the finished disc. [Release notes](RELEASE_NOTES.md) |
-| Compatibility | Flycast 2.7, offline. Saves move both ways between the Japanese and English discs. [Other setups and limits](KNOWN_ISSUES.md) |
-| Human acceptance | Cris played the game and approved this exact disc image. A real Dreamcast, online play and complete playthroughs remain unverified. |
+| Translation | Four class stories, missions, tutorials, menus, item and spell text, character titles and VMU messages |
+| Graphics | Menu headings, equipment tabs, spell names, lobby labels and on-disc Dream Passport menus |
+| Original presentation | Opening movie, music, voices and original artwork preserved apart from localized lettering |
+| Japanese retained | Staff names, Japanese name entry, guild emblems, some background lettering and shared network text |
+| Controls | New characters start on Type B. Keyboards open on ABC. Type A and Japanese keyboard pages remain available. |
+| Compatibility | Offline play in Flycast 2.7. Save transfers verified in both directions with the Japanese edition. |
+| Human testing | Human playtesting and final release acceptance were completed. |
+| Coverage limits | Original hardware, online play, RetroAchievements and complete playthroughs of all four stories remain unverified. |
 
 ## Download
 
-**[Project_Jade_English_1.0.zip](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0.zip)** · [Release page and ZIP checksum](https://github.com/Crisito87/project-jade/releases/tag/v1.0)
+**[Project_Jade_English_1.0.zip](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0.zip)** · [GitHub release](https://github.com/Crisito87/project-jade/releases/tag/v1.0) · [Release notes](RELEASE_NOTES.md)
 
-Choose the named ZIP under **Assets**. GitHub's automatic source archives omit the patch.
+The ZIP contains the xdelta patch, a Python installer and documentation. GitHub’s automatic source archives omit the patch. A copy of the Japanese game is required.
 
 ## Installation and verification
 
-1. Start from a three-track GDI of the Japanese disc. Only `track03.bin` changes.
-2. Run the installer, or apply the xdelta patch to `track03.bin` yourself.
-3. Check the new track and open the new GDI. [Step-by-step guide](INSTALL.md)
+1. Start with the Japanese three-track GDI, **T-14304M · V1.027**. Back up the VMU.
+2. Extract the ZIP. Run `apply.py` with Python 3.8 or later, or use xdelta3 to patch a copy of `track03.bin`.
+3. Verify the English track against the SHA-256 below. Keep all three tracks beside the GDI and open the English GDI in the emulator.
 
-| track03.bin | SHA-256 |
+[Installation commands and full disc hashes](INSTALL.md)
+
+| File | SHA-256 |
 |---|---|
-| Japan · V1.027 | `d58316677ca9c5a1d301e862dd0b1acff49e1a56bb2adfe5414778163964112c` |
-| English 1.0 | `b78ff6bb1dd7509c17f4e6d0e8c89143e195fee0d99903b4ce295b9061026741` |
+| Release ZIP | `a11cec883073898b46e9804fa322b9dcde23dc777433147e0517b0d26227d173` |
+| English 1.0 xdelta patch | `5bb2d4e0e89c47080ad1beee30b030b02729c05a4359e7d37692cc57e5c578cf` |
+| Japanese `track03.bin` · V1.027 | `d58316677ca9c5a1d301e862dd0b1acff49e1a56bb2adfe5414778163964112c` |
+| English `track03.bin` · 1.0 | `b78ff6bb1dd7509c17f4e6d0e8c89143e195fee0d99903b4ce295b9061026741` |
+
+## Compatibility and known limitations
+
+Offline testing covered missions, combat, saving and loading. Some long equipment names may wrap or extend beyond the Gear window. A small number of Japanese graphics and dialogue passages have uncertain in-game use. [Compatibility and known limitations](KNOWN_ISSUES.md) describes these cases and the limits of testing.
 
 ## AI assistance
 
-Cris directed the work, played the builds and made the final decisions. The project used AI extensively. **OpenAI Codex** and **Claude (Anthropic)** did the Japanese-to-English translation, reverse engineering, programming, graphical lettering and automated testing. **Íris (ChatGPT / OpenAI)** supported planning, localization strategy and QA coordination.
+Project Jade used extensive AI assistance. OpenAI Codex and Claude (Anthropic) contributed to Japanese-to-English translation, reverse engineering, programming, graphics, testing and documentation. Íris (ChatGPT / OpenAI) supported project planning, localization strategy and test coordination.
 
-The translation received separate AI-assisted reviews against the Japanese. There has been no independent human Japanese-language review.
+Separate AI-assisted reviews compared the English text with the Japanese original. The translation has not undergone independent human Japanese-language review.
 
 ## Credits and licence
 
-[Contributors](CREDITS.md) · [Rights and licensing](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+**Cris** — Project Lead & Localization Director
+
+[Full credits](CREDITS.md) · [Rights and licensing](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Bug reports
 
-Open [GitHub Issues](https://github.com/Crisito87/project-jade/issues), choose **New issue** and use **Bug report**. Include your setup, class, place and the steps to reproduce the issue. A screenshot helps. Please keep disc images, BIOS files, saves and personal information out of reports.
+Use the **Bug report** template in [GitHub Issues](https://github.com/Crisito87/project-jade/issues). Include the game version, hardware or emulator, character class, location and steps to reproduce the issue. A screenshot can help identify a display problem. Omit disc images, BIOS files, saves and personal information.
 
-*Project Jade is an unofficial, non-commercial fan project. It is independent of Hudson Soft, Konami, Sega and the game's other rights holders. No endorsement is implied.*
+*Project Jade is an unofficial, non-commercial fan translation. It is independent of Hudson Soft, Konami, Sega and the other rights holders. No endorsement is implied.*

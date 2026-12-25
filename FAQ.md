@@ -1,45 +1,45 @@
 # Frequently asked questions
 
-## Can I play it alone?
+## Does English 1.0 support offline single-player?
 
-Yes. Start **Play** on the title screen, create a character and take missions at the front desk of your town. **Site** opens the disc's old web browser, which needs a connection.
+Yes. Select **Play** at the title screen, create a character and visit the front desk in the character’s hometown to accept missions. **Site** opens the on-disc Dream Passport browser. External websites require a connection.
 
-## Does it work online?
+## Does the patch enable online play?
 
-Not tested. The translation leaves the network code and the text sent to other players as they were. It does not add or restore any online service.
+The translation preserves the original network code and outgoing network text. It does not provide or restore online services. Live multiplayer compatibility remains unverified.
 
-## Can I use my Japanese save?
+## Can I use a Japanese save?
 
-Yes. In Flycast, a save made on the English disc loaded and saved again on the Japanese disc, then came back to English with the same level, gold and gear. Back up your VMU first.
+Yes. In Flycast, a save created in English loaded on the Japanese disc and returned to the English disc after saving again. Level, EXP and gold matched. Back up the VMU before switching editions.
 
-## The game says I need 198 free blocks
+## Why does the game require 198 free blocks?
 
-That is the original requirement. A VMU has 200 blocks, so it must be almost empty. You can play without saving if you continue past the warning.
+The Japanese game reserves 198 of a standard VMU’s 200 blocks. Continuing past the warning allows play without saving.
 
-## Will I lose my things when I go back to town?
+## What happens when I return to town?
 
-You keep what you carry, your gold and your EXP. Anything you left on the ground vanishes. Save and Quit follows the same rule.
+The character retains carried items, gold and EXP. Items left on the ground disappear. **Save and Quit** follows the same rule.
 
-## What are Gold 1000 and Gold 10000 in my bag?
+## What do Gold 1000 and Gold 10000 do?
 
-They are commands for dropping money. **Drop** puts up to that much gold on the ground, and holding B on it picks it up again. They are always listed, even when you have no gold.
+These are commands for dropping money. **Drop** places up to the stated amount on the ground, limited by the character’s balance. Both commands remain in the inventory even when the balance is zero.
 
-## How do I pick things up?
+## How do I collect items and gold?
 
-Hold **B** and walk over the item.
+Hold **B** while walking over the item or gold.
 
-## Can a Jade be removed from my gear?
+## Can I remove a Jade from equipment?
 
-No. Setting one is permanent, and the smith asks you twice.
+No. Jade Craft is permanent. The smith asks for confirmation twice.
 
-## Which button setup does it use?
+## Which control layout is selected by default?
 
-New characters start on **Type B**. The Japanese game starts on Type A. You can switch in the Pause menu, and existing saves keep their own setting.
+New characters start with **Type B**. Select **Controls** in the Pause menu to switch layouts. Existing saves retain their control settings.
 
-## How do I type a name?
+## Can I enter a Japanese name?
 
-The keyboard opens on the ABC page. L and R change to the Japanese pages.
+Yes. The keyboard opens on ABC. Use **L** and **R** to switch to the Japanese pages.
 
-## Where do I get the game?
+## Is the game included?
 
-The project supplies a translation patch only. You need to provide your own Japanese game and any required system files.
+The download contains a translation patch, installer and documentation. Supply the original Japanese game and any required system files separately. See [installation](INSTALL.md).
