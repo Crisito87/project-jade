@@ -30,6 +30,10 @@ English 1.0 · Native Dreamcast resolution, 640 × 480.
 </tr>
 </table>
 
+## Gameplay video
+
+[Watch the official English 1.0 gameplay showcase](https://youtu.be/u1-9EZj8w_Y). Recorded in Flycast with scripted controller inputs, original game audio and no commentary. The video follows a new Knight from Rutakas into Monster Cave and shows a save and reload.
+
 ## Status at a glance
 
 | Area | English 1.0 |
