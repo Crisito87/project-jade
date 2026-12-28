@@ -1,11 +1,13 @@
 # Project Jade
 *Rune Jade* (ルーンジェイド) · Sega Dreamcast · Japan, 2000
 
-[**Download English 1.0**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0.zip) · [Report a bug](https://github.com/Crisito87/project-jade/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
+[**BPS**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03.bps) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03.xdelta) · [SHA-256](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03_SHA256SUMS.txt) · [Report a bug](https://github.com/Crisito87/project-jade/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
 
 **Project Jade English 1.0** is a free English translation of Hudson Soft’s Dreamcast action RPG *Rune Jade*. Each of the four playable classes has a distinct hometown and story. The game supports offline single-player missions, dungeon exploration and equipment customization with Jades.
 
 This release preserves the original gameplay and save format. The experimental Enhanced edition is separate and private.
+
+Choose **one** patch. Both produce the same complete image, byte for byte. The direct xdelta is identical to the one in the original ZIP. No installer is required.
 
 ## Screenshots
 
@@ -56,10 +58,10 @@ The ZIP contains the xdelta patch, a Python installer and documentation. GitHub�
 ## Installation and verification
 
 1. Start with the Japanese three-track GDI, **T-14304M · V1.027**. Back up the VMU.
-2. Extract the ZIP. Run `apply.py` with Python 3.8 or later, or use xdelta3 to patch a copy of `track03.bin`.
+2. Apply the BPS with Floating IPS or the xdelta with Delta Patcher to a copy of `track03.bin`. Keep the original filename in a separate folder.
 3. Verify the English track against the SHA-256 below. Keep all three tracks beside the GDI and open the English GDI in the emulator.
 
-[Installation commands and full disc hashes](INSTALL.md)
+[Installation guide and full disc hashes](INSTALL.md)
 
 | File | SHA-256 |
 |---|---|

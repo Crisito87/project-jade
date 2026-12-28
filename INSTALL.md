@@ -3,11 +3,38 @@
 ## What you need
 
 - Your own Japanese *Rune Jade* disc, **T-14304M, V1.027**, as a **GDI with three tracks** of 2,352-byte sectors. Other dumps, such as BIN/CUE sets with different tracks, are unverified.
-- About 1.2 GB of free space for the English disc.
-- [Project Jade English 1.0](https://github.com/Crisito87/project-jade/releases/tag/v1.0). Download `Project_Jade_English_1.0.zip`, compare its SHA-256 with the release page and extract it.
-- Python 3.8 or later for the installer, or an xdelta patcher such as xdelta3 or Delta Patcher for manual installation.
-
+- Allow about 2.5 GB of free space for the working copy and English disc.
 Back up your VMU before switching discs.
+
+## Quick installation
+
+[**BPS**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03.bps) · [**xdelta3/VCDIFF**](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03.xdelta) · [SHA-256](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0_Track03_SHA256SUMS.txt)
+
+Choose **one** patch. Both produce the same complete image, byte for byte. The direct xdelta is identical to the one in the original ZIP. No installer is required.
+
+1. Back up your saves. Locate the Japanese third track, `track03.bin`. Use a **copy** of that file for patching. Keep the original safe.
+2. Create an empty folder for the translation. Copy the GDI, `track01.bin` and `track02.raw` into it without renaming anything.
+3. Check the original file and download against the SHA-256 values below. For example, on Windows with 7-Zip installed, right-click the file and choose **7-Zip → CRC SHA → SHA-256**. Stop if a value differs and check the edition.
+
+### Option 1 · BPS with Floating IPS
+
+Download the separate BPS. Open [Floating IPS](https://github.com/Sir-Walrus/Flips/releases/latest) and choose **Apply Patch**. Select `Project_Jade_English_1.0_Track03.bps`, then the copy of the Japanese BIN. Save the result in the translation folder under the original BIN filename.
+
+### Option 2 · xdelta3 with Delta Patcher
+
+Download `Project_Jade_English_1.0_Track03.xdelta`. In [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases/latest), select the copy of the Japanese BIN under **Original file** and the `.xdelta` under **XDelta patch**. Enable **Backup original file** and keep **Checksum validation** on. Click **Apply patch**. Move the BIN with `PATCHED` in its name to the translation folder and rename it to the original BIN filename.
+
+### Final check
+
+Verify the translated BIN's SHA-256, then open the **GDI** in the translation folder. Keeping the original filenames lets you use the GDI without editing it.
+
+| File | SHA-256 |
+|---|---|
+| The Japanese third track, `track03.bin` | `d58316677ca9c5a1d301e862dd0b1acff49e1a56bb2adfe5414778163964112c` |
+| ZIP | `a11cec883073898b46e9804fa322b9dcde23dc777433147e0517b0d26227d173` |
+| BPS | `38ac1a1e3d75f8275ffdb6514ae9f4c3ca34257afeee32b1cd492fcaf85ddf54` |
+| xdelta3 | `5bb2d4e0e89c47080ad1beee30b030b02729c05a4359e7d37692cc57e5c578cf` |
+| Translated BIN | `b78ff6bb1dd7509c17f4e6d0e8c89143e195fee0d99903b4ce295b9061026741` |
 
 ## Check your files
 
@@ -44,7 +71,11 @@ Run the command for the operating system in the directory containing the file. R
 | macOS | `shasum -a 256 "track03.bin"` |
 | Linux | `sha256sum "track03.bin"` |
 
-## Option A · Python installer
+## Optional original ZIP methods
+
+The [original ZIP](https://github.com/Crisito87/project-jade/releases/download/v1.0/Project_Jade_English_1.0.zip) includes the same xdelta under a different name. Extract it for the following alternatives.
+
+### Option A · Python installer
 
 Open a terminal in the extracted ZIP directory. Supply the path to the Japanese GDI and a new output directory.
 
@@ -56,7 +87,7 @@ On Windows, use `py` in place of `python3`. The output directory must not alread
 
 If the descriptor hash differs but all three Japanese tracks match, use Option B with a copy of the original descriptor. If any track hash differs, check the source edition before proceeding.
 
-## Option B · Manual patching
+### Option B · Manual patching
 
 1. Copy the three tracks and GDI to a separate directory. Keep the original files intact.
 2. In the copy, apply the xdelta patch to `track03.bin`. Select a separate output file in Delta Patcher or run this command with xdelta3 from the directory containing the copied tracks and the patch.
